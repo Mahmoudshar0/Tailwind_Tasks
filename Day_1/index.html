@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container-fluid mx-auto px-10 bg-slate-100">
+      <!-- NavBar -->
+      <div class="mx-auto flex justify-between items-center py-3">
+        <div class="text-violet-800 font-bold text-lg cursor-pointer">
+          MyPortfilio
+        </div>
+        <div
+          class="hidden md:flex justify-center gap-5 items-center font-semibold"
+        >
+          <span><a href="#">Home</a></span>
+          <span><a href="#services">Services</a></span>
+          <span><a href="#projects">Projects</a></span>
+          <span><a href="#contact">Contact</a></span>
+        </div>
+        <button class="md:hidden border border-gray-300 rounded-md py-1 px-5">
+          Menu
+        </button>
+      </div>
+
+      <!-- Hero -->
+      <div
+        class="mx-auto flex justify-between items-center py-10 px-5 bg-gradient-to-r from-violet-500 to-violet-600"
+      >
+        <div>
+          <h1 class="max-w-95 text-5xl font-bold text-white">
+            Build Modern UI Experience
+          </h1>
+          <p class="my-8 text-white text-sm">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt,
+            commodi.
+          </p>
+          <div class="flex items-center gap-3 flex-wrap">
+            <button
+              class="bg-white rounded-lg py-3 px-7 text-violet-700 cursor-pointer hover:bg-transparent hover:text-white border border-white transition duration-200"
+            >
+              View Work
+            </button>
+            <button
+              class="bg-transparent rounded-lg py-3 px-7 text-white cursor-pointer hover:bg-white hover:text-violet-700 border border-white transition duration-200"
+            >
+              View Work
+            </button>
+          </div>
+        </div>
+        <div class="hidden lg:flex w-1/2 h-1/2 items-center justify-center">
+          <img class="max-w-full rounded-lg" src="./assets/forest.jpg" alt="" />
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div class="mx-auto py-20 bg-slate-200 px-5">
+        <h2 id="services" class="text-center text-3xl font-bold mb-5">
+          Services
+        </h2>
+        <div class="flex justify-center gap-7 flex-wrap items-center">
+          <div class="flex flex-col overflow-hidden rounded-md w-75 bg-white">
+            <img width="100%" src="./assets/forest.jpg" alt="" />
+            <div class="pl-5 pr-2">
+              <h3 class="my-3 font-semibold text-lg">UI Design</h3>
+              <p class="mb-5">Modern and clean interface designs.</p>
+            </div>
+          </div>
+          <div class="flex flex-col overflow-hidden rounded-md w-75 bg-white">
+            <img width="100%" src="./assets/forest.jpg" alt="" />
+            <div class="pl-5 pr-2">
+              <h3 class="my-3 font-semibold text-lg">UI Design</h3>
+              <p class="mb-5">Modern and clean interface designs.</p>
+            </div>
+          </div>
+          <div class="flex flex-col overflow-hidden rounded-md w-75 bg-white">
+            <img width="100%" src="./assets/forest.jpg" alt="" />
+            <div class="pl-5 pr-2">
+              <h3 class="my-3 font-semibold text-lg">UI Design</h3>
+              <p class="mb-5">Modern and clean interface designs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projects -->
+      <div class="mx-auto py-20 bg-zinc-200 px-5">
+        <h2 id="projects" class="text-center text-3xl font-bold mb-5">
+          Projects
+        </h2>
+        <div class="flex justify-center gap-7 flex-wrap items-center">
+          <div class="flex flex-col overflow-hidden rounded-md w-75 bg-white">
+            <img width="100%" src="./assets/forest.jpg" alt="" />
+            <div class="px-3 space-y-3 mt-3">
+              <h3 class="font-semibold text-lg">Dashboard UI</h3>
+              <p class="">Analytics & admin Dashboard</p>
+              <button
+                class="mb-3 w-full py-1 text-center text-white cursor-pointer font-semibold bg-slate-950 rounded-md"
+              >
+                View Project
+              </button>
+            </div>
+          </div>
+          <div class="flex flex-col overflow-hidden rounded-md w-75 bg-white">
+            <img width="100%" src="./assets/forest.jpg" alt="" />
+            <div class="px-3 space-y-3 mt-3">
+              <h3 class="font-semibold text-lg">Dashboard UI</h3>
+              <p class="">Analytics & admin Dashboard</p>
+              <button
+                class="mb-3 w-full py-1 text-center text-white cursor-pointer font-semibold bg-slate-950 rounded-md"
+              >
+                View Project
+              </button>
+            </div>
+          </div>
+          <div class="flex flex-col overflow-hidden rounded-md w-75 bg-white">
+            <img width="100%" src="./assets/forest.jpg" alt="" />
+            <div class="px-3 space-y-3 mt-3">
+              <h3 class="font-semibold text-lg">Dashboard UI</h3>
+              <p class="">Analytics & admin Dashboard</p>
+              <button
+                class="mb-3 w-full py-1 text-center text-white cursor-pointer font-semibold bg-slate-950 rounded-md"
+              >
+                View Project
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="mx-auto py-20 bg-stone-200 px-5">
+        <h2 id="skills" class="text-center text-3xl font-bold mb-5">Skills</h2>
+        <div class="flex flex-wrap justify-center items-center gap-5">
+          <div class="rounded-xl py-4 px-20 text-center text-xl bg-white">
+            HTML
+          </div>
+          <div class="rounded-xl py-4 px-20 text-center text-xl bg-white">
+            React
+          </div>
+          <div class="rounded-xl py-4 px-20 text-center text-xl bg-white">
+            Node
+          </div>
+          <div class="rounded-xl py-4 px-20 text-center text-xl bg-white">
+            Next
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div
+        id="contact"
+        class="py-8 bg-gradient-to-r from-sky-700 to-violet-700 flex justify-center items-center flex-col gap-5"
+      >
+        <h2 class="text-white font-bold text-xl">Let`s Work Togther</h2>
+        <button
+          class="bg-white rounded-lg cursor-pointer py-2 px-4 text-violet-700"
+        >
+          Get In Touch
+        </button>
+      </div>
+
+      <!-- Footer -->
+      <div class="p-5 bg-slate-800 flex flex-wrap justify-between items-center gap-3">
+        <p class="text-white">2025 MyPortfilio. All rights reserved.</p>
+        <div class="flex items-center gap-5 text-white">
+          <a href="#">Linkedin</a>
+          <a href="#">Facebook</a>
+          <a href="#">Github</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Day 3 tailwindcss</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            borderRadius: {
+              main: "10px",
+            },
+          },
+        },
+      };
+    </script>
+    <style type="text/tailwindcss">
+      @layer components {
+        .sg {
+          @apply bg-gradient-to-r from-violet-500 to-indigo-600 rounded-main py-2 px-4 text-white;
+        }
+        .smooth {
+          @apply transition duration-700;
+        }
+        .stats {
+          @apply bg-white dark:bg-slate-700 rounded-main p-4 text-left text-black dark:text-white text-2xl font-bold
+          [&>*:first-child]:text-gray-500 [&>*:first-child]:text-sm [&>*:first-child]:font-normal smooth;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-slate-300 dark:bg-slate-900 smooth">
+    <!-- Toggle btn -->
+    <div class="fixed mb-5 right-0 top-0 text-right pt-5 pr-5">
+      <button class="sg" onclick="toggleMode()">toggle mode 🌙</button>
+    </div>
+
+    <div class="px-5 grid grid-cols-1 sm:grid-cols-4 pt-20 gap-4">
+      <!-- Header -->
+      <header
+        class="col-span-4 sg flex justify-between items-center text-white"
+      >
+        <h2 class="text-lg font-bold">🚀 Creative Dashboard</h2>
+        <p class="text-sm">Modern UI Enterprice</p>
+      </header>
+
+      <!-- Navbar -->
+      <div
+        class="col-span-4 sm:col-span-1 bg-white smooth dark:bg-slate-700 dark:text-white text-left p-5 rounded-main"
+      >
+        <h3 class="text-xl mb-3 font-semibold">Menu</h3>
+        <ul class="space-y-4">
+          <li>🏡 Home</li>
+          <li>📊 Analytics</li>
+          <li>📁 Projects</li>
+          <li>⚙️ Settings</li>
+        </ul>
+      </div>
+
+      <!-- Main content -->
+      <div class="col-span-4 sm:col-span-3 grid grid-cols-1 gap-4 smooth ">
+        <!-- Stats Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="stats">
+            <p>Users</p>
+            <h2>+ 1.245</h2>
+          </div>
+          <div class="stats">
+            <p>Revenue</p>
+            <h2>+ $8.430</h2>
+          </div>
+          <div class="stats">
+            <p>Orders</p>
+            <h2>+ 320</h2>
+          </div>
+        </div>
+
+        <!-- Service Cards -->
+        <div class=" row-span-2 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 smooth">
+          <div class="bg-white dark:bg-slate-700 smooth rounded-main overflow-hidden">
+            <div class="" class="bg-blue-500">
+              <img class="aspect-video" src="./assets/forest.jpg" alt="" />
+            </div>
+            <div class="p-4 space-y-3">
+              <h2 class="dark:text-white">UI Design</h2>
+              <p class="text-sm text-gray-400">
+                Lorem ipsum dolor sit amet consectetur adipisicing.
+              </p>
+              <button
+                class="bg-violet-600 p-2 text-center w-full rounded-main text-white"
+              >
+                View
+              </button>
+            </div>
+          </div>
+          <div class="bg-white  dark:bg-slate-700 smooth rounded-main overflow-hidden">
+            <div class="">
+              <img class="" src="./assets/forest2.jpg" alt="" />
+            </div>
+            <div class="p-4 space-y-3">
+              <h2 class="dark:text-white">UI Design</h2>
+              <p class="text-sm text-gray-400">
+                Lorem ipsum dolor sit amet consectetur adipisicing.
+              </p>
+              <button
+                class="bg-violet-600 p-2 text-center w-full rounded-main text-white"
+              >
+                View
+              </button>
+            </div>
+          </div>
+          <div class="bg-white  dark:bg-slate-700 smooth rounded-main overflow-hidden">
+            <div>
+              <img class="w-full" src="./assets/wallpaperflare.com_wallpaper0.jpg" alt="" />
+            </div>
+            <div class="p-4 space-y-3">
+              <h2 class="dark:text-white">UI Design</h2>
+              <p class="text-sm text-gray-400">
+                Lorem ipsum dolor sit amet consectetur adipisicing.
+              </p>
+              <button
+                class="bg-violet-600 p-2 text-center w-full rounded-main text-white"
+              >
+                View
+              </button>
+            </div>
+          </div>
+          <div class="bg-white  dark:bg-slate-700 smooth rounded-main overflow-hidden">
+            <div class=" ">
+              <img class=" aspect-video" src="./assets/moon.jpg" alt="" />
+            </div>
+            <div class="p-4 space-y-3">
+              <h2 class="dark:text-white">UI Design</h2>
+              <p class="text-sm text-gray-400">
+                Lorem ipsum dolor sit amet consectetur adipisicing.
+              </p>
+              <button
+                class="bg-violet-600 p-2 text-center w-full rounded-main text-white"
+              >
+                View
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-slate-700 mb-5 dark:text-white smooth col-span-4 text-center rounded-main p-4">
+        © 2026 Creative Dashboard ✨
+      </div>
+    </div>
+
+    <script>
+      function toggleMode() {
+        document.documentElement.classList.toggle("dark");
+        console.log(document.documentElement);
+      }
+    </script>
+  </body>
+</html>
